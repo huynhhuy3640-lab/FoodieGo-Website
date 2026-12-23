@@ -32,8 +32,8 @@ Yêu cầu Python 3.10+ và Node.js LTS (npm đi kèm). Mở hai terminal trong 
 4. Cài/chạy frontend ở terminal thứ hai:
 
    ```powershell
-   cd D:\foodiego\frontend
-   npm install
+   cd D:\foodiego
+   npm --prefix frontend install
    npm run dev
    ```
 
@@ -52,7 +52,7 @@ Tài khoản admin development mẫu sau khi cấu hình và seed database sạc
 ```powershell
 cd D:\foodiego\backend
 py -m pytest -q
-cd D:\foodiego\frontend
+cd D:\foodiego
 npm run build
 ```
 

@@ -469,6 +469,20 @@ function App() {
               </section>
             )}
 
+            <div className="menu-layout">
+              <aside className="category-sidebar" aria-label="Lọc món theo danh mục">
+                <h2>DANH MỤC MÓN ĂN</h2>
+                <button className={`category-sidebar-item ${categoryId === 0 ? "selected" : ""}`} aria-pressed={categoryId === 0} onClick={() => setCategoryId(0)}>
+                  <span className="sidebar-category-photo fallback-photo" aria-hidden="true">🍽️</span><span>Tất cả món</span><span className="sidebar-chevron">›</span>
+                </button>
+                {categories.map(category => (
+                  <button key={category.id} className={`category-sidebar-item ${categoryId === category.id ? "selected" : ""}`} aria-pressed={categoryId === category.id} onClick={() => setCategoryId(category.id)}>
+                    <FoodImage className="sidebar-category-photo" image={categoryPhoto(category.id) ?? "🍽️"} categoryId={category.id} alt="" />
+                    <span>{category.name}</span><span className="sidebar-chevron">›</span>
+                  </button>
+                ))}
+              </aside>
+
             <section id="menu" className="menu-section">
               <div className="section-heading">
                 <div><span className="section-kicker">THỰC ĐƠN HÔM NAY</span><h2>Chọn món bạn yêu</h2></div>
@@ -498,6 +512,7 @@ function App() {
                       <option value="price_desc">Giá cao đến thấp</option>
                     </select>
                   </label>
+                  <button className="clear-filters" onClick={() => { setQuery(""); setCategoryId(0); setMinPrice(""); setMaxPrice(""); setInStockOnly(false); setSort("popular"); }}>Xóa bộ lọc</button>
                 </div>
               </div>
               {loadingProducts ? <div className="product-grid" aria-label="Đang tải thực đơn">{Array.from({ length: 8 }, (_, i) => <div className="product-skeleton" key={i}><div /><span /><span /></div>)}</div> : productsError ? (
@@ -521,6 +536,7 @@ function App() {
                 </div>
               )}
             </section>
+            </div>
             <section className="perks">
               <div><span>✳</span><b>Nguyên liệu tươi</b><small>Chọn lọc mỗi ngày</small></div>
               <div><span>⚡</span><b>Giao nhanh chóng</b><small>Theo dõi đơn hàng</small></div>

@@ -1,0 +1,19 @@
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Python environments, bytecode and test artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend dependencies and generated builds
+node_modules/
+dist/
+
+# Local application databases and transient logs
+backend/*.db
+*.log

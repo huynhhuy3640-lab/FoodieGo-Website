@@ -25,7 +25,7 @@ export function ProductCard({ product, isPopular, disabled, isFavorite, onOpen, 
       <div className="product-details">
         <button className="product-name" onClick={() => onOpen(product.id)}>{product.name}</button>
         <p className="product-description">{product.description}</p>
-        <div className="product-meta"><span>★ {product.rating.toFixed(1)}</span><span>Đã bán {product.sold}</span></div>
+        <div className="product-meta"><span>★ {product.rating.toFixed(1)}</span><span>Đã bán {product.sold}</span><span className={product.stock > 0 ? "in-stock" : "out-of-stock"}>{product.stock > 0 ? "Còn hàng" : "Hết hàng"}</span></div>
         <div className="product-buy">
           <div><b>{formatVnd(price)}</b>{product.sale_price && <del>{formatVnd(product.price)}</del>}</div>
           <div className="product-actions">

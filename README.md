@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FoodieGo
 
 Website đặt món full stack dùng React 18, TypeScript, Vite, FastAPI, SQLAlchemy và SQLite. Giao diện xanh đậm, cam và kem hỗ trợ tìm kiếm, danh mục, lọc giá/tồn kho, món bán chạy, yêu thích trên thiết bị, chi tiết món, tài khoản, giỏ hàng, coupon, COD, lịch sử đơn và trang admin quản lý món/danh mục/người dùng/đơn hàng.
@@ -62,3 +63,6 @@ Build frontend chạy TypeScript strict check trước Vite. Test API tạo data
 Thanh toán ngoài COD, upload ảnh, phân trang, rate limiting, email xác minh/khôi phục mật khẩu và migration Alembic chưa được triển khai. Cần cấu hình HTTPS, database production, origin CORS, sao lưu, giám sát và secrets manager trước khi public deployment.
 
 Ảnh hero và ảnh minh họa theo danh mục được tải từ Unsplash; khi ảnh không tải được, giao diện hiển thị emoji thay thế. Backend hiện chưa có dữ liệu nhà hàng nên chưa có mục nhà hàng đề xuất.
+=======
+# FoodieGo-Website
+>>>>>>> b160829e6cd3826ac18582a81f259c57fcdcb2b2
